@@ -64,7 +64,7 @@
     {
       "slug": "iraq",
       "code": "iq",
-      "url": null,
+      "url": "https://evsiraq.com",
       "status": "coming_soon",
       "name": { "en": "Iraq", "ar": "العراق" },
       "city": { "en": "Baghdad", "ar": "بغداد" },
@@ -73,7 +73,7 @@
     {
       "slug": "bangladesh",
       "code": "bd",
-      "url": null,
+      "url": "https://evsbgd.com",
       "status": "coming_soon",
       "name": { "en": "Bangladesh", "ar": "بنغلاديش" },
       "city": { "en": "Dhaka", "ar": "دكا" },

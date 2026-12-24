@@ -4,7 +4,7 @@
   "en": {
     "intro": {
       "eyebrow": "EV service in Bahrain",
-      "heading": "The island is going electric faster than its workshops are.",
+      "heading": "The island is going electric faster than its workshops are",
       "body": [
         "Bahrain has one of the densest vehicle populations in the Gulf and a charging network expanding toward a planned two hundred public points, mapped nationally at goEV.bh. What it does not yet have is independent capacity to service the cars arriving on the back of that.",
         "Almost every electric car on the island is still inside its manufacturer warranty, so the independent work has not started. It will: a warranty runs out, an imported car needs software it did not come with, a battery that has spent four summers at forty degrees stops holding what it used to. That is the gap EVS is opening in Bahrain to fill.",
@@ -14,7 +14,7 @@
 
     "brands": {
       "eyebrow": "Brands",
-      "heading": "The cars we are set up for.",
+      "heading": "The cars we are set up for",
       "body": "BYD is the most-searched car brand in Bahrain by a wide margin. Tesla arrives mostly through importers and across the King Fahd Causeway. Both need things a general workshop cannot do — and so do the German and Korean EVs now common on the island.",
       "featured": ["byd", "tesla", "bmw", "hyundai", "kia", "mercedes-benz"],
       "cta": "All brands we will cover"
@@ -22,7 +22,7 @@
 
     "charging": {
       "eyebrow": "Charging",
-      "heading": "Charging in Bahrain, honestly.",
+      "heading": "Charging in Bahrain, honestly",
       "body": [
         "The public network is real and growing. goEV.bh maps it live, the national roadmap targets more than two hundred points, and EVzone's site near the Zain tower — built with Huawei, liquid-cooled for Gulf conditions — runs up to 360 kW. There are free Tesla destination chargers in the basement at City Centre Bahrain, Type 1 at 3.2 kW, usable by any car.",
         "What matters for the life of your battery is not the fast chargers, though. It is where the car sits for the other twenty-three hours. A pack left at full charge in an open car park at sixty degrees ages faster than one that spends its life on a home wall box at a sensible state of charge — and in Bahrain that difference compounds every summer."
@@ -36,14 +36,14 @@
 
     "areas": {
       "eyebrow": "Coverage",
-      "heading": "One centre covers the island.",
+      "heading": "One centre covers the island",
       "body": "Bahrain is roughly 780 square kilometres. Unlike Saudi Arabia or the UAE, that means a single properly equipped workshop can serve the whole country — so there is no reason to accept a long wait or a half-finished job from somewhere that only handles part of an electric car.",
       "list": ["Manama", "Riffa", "Muharraq", "Salmabad", "Sitra", "Isa Town", "Hidd", "Budaiya"]
     },
 
     "faqs": {
       "eyebrow": "Questions",
-      "heading": "Before you ask.",
+      "heading": "Before you ask",
       "items": [
         {
           "q": "Is EVS open in Bahrain yet?",
@@ -76,7 +76,7 @@
   "ar": {
     "intro": {
       "eyebrow": "صيانة السيارات الكهربائية في البحرين",
-      "heading": "الجزيرة تتحول إلى الكهرباء أسرع من ورشها.",
+      "heading": "الجزيرة تتحول إلى الكهرباء أسرع من ورشها",
       "body": [
         "تملك البحرين واحدة من أكثف كثافات المركبات في الخليج، وشبكة شحن تتوسع نحو مئتي نقطة عامة مخطط لها، تُعرض على خريطة goEV.bh. وما ينقصها هو القدرة المستقلة على صيانة السيارات التي تصل مع هذا التوسع.",
         "فمعظم السيارات الكهربائية في الجزيرة ما زالت ضمن ضمان الشركة الصانعة، ولذلك لم يبدأ العمل المستقل بعد. وسيبدأ: ينتهي ضمان، وتحتاج سيارة مستوردة برمجيات لم تأتِ بها، وبطارية قضت أربعة صيفيات عند أربعين درجة تتوقف عن حفظ ما كانت تحفظه. وهذه هي الفجوة التي تفتتح إي في إس في البحرين لسدّها.",
@@ -86,7 +86,7 @@
 
     "brands": {
       "eyebrow": "العلامات",
-      "heading": "السيارات التي نحن مجهزون لها.",
+      "heading": "السيارات التي نحن مجهزون لها",
       "body": "بي واي دي هي العلامة الأكثر بحثاً في البحرين بفارق كبير. وتسلا تصل غالباً عبر المستوردين وجسر الملك فهد. وكلتاهما تحتاج ما لا تستطيعه ورشة عامة — وكذلك السيارات الكهربائية الألمانية والكورية الشائعة الآن في الجزيرة.",
       "featured": ["byd", "tesla", "bmw", "hyundai", "kia", "mercedes-benz"],
       "cta": "كل العلامات التي نخدمها"
@@ -94,7 +94,7 @@
 
     "charging": {
       "eyebrow": "الشحن",
-      "heading": "الشحن في البحرين، بصراحة.",
+      "heading": "الشحن في البحرين، بصراحة",
       "body": [
         "الشبكة العامة حقيقية وتتوسع. تعرضها goEV.bh مباشرة، وتستهدف الخطة الوطنية أكثر من مئتي نقطة، وموقع EVzone قرب برج زين — المبني مع هواوي بتبريد سائل لظروف الخليج — يصل إلى 360 كيلوواط. وهناك شواحن تسلا مجانية في الطابق السفلي بسيتي سنتر البحرين.",
         "لكن ما يهم عمر بطاريتك ليس الشواحن السريعة، بل أين تقف السيارة الساعات الثلاث والعشرين الأخرى. فبطارية تُترك ممتلئة في موقف مكشوف عند ستين درجة تتدهور أسرع من واحدة تقضي حياتها على شاحن منزلي بشحن معتدل."
@@ -108,14 +108,14 @@
 
     "areas": {
       "eyebrow": "التغطية",
-      "heading": "مركز واحد يغطي الجزيرة.",
+      "heading": "مركز واحد يغطي الجزيرة",
       "body": "مساحة البحرين نحو 780 كيلومتراً مربعاً. وخلافاً للسعودية أو الإمارات، يعني ذلك أن ورشة واحدة مجهزة جيداً تخدم الدولة كاملة — فلا داعي لقبول انتظار طويل أو عمل ناقص من مكان يتعامل مع جزء من السيارة الكهربائية فقط.",
       "list": ["المنامة", "الرفاع", "المحرق", "سلماباد", "سترة", "مدينة عيسى", "الحد", "البديع"]
     },
 
     "faqs": {
       "eyebrow": "أسئلة",
-      "heading": "قبل أن تسأل.",
+      "heading": "قبل أن تسأل",
       "items": [
         {
           "q": "هل افتتحت إي في إس في البحرين؟",
