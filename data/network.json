@@ -65,19 +65,19 @@
       "slug": "iraq",
       "code": "iq",
       "url": null,
-      "status": "planned",
+      "status": "coming_soon",
       "name": { "en": "Iraq", "ar": "العراق" },
       "city": { "en": "Baghdad", "ar": "بغداد" },
-      "blurb": { "en": "Planned.", "ar": "قيد التخطيط." }
+      "blurb": { "en": "Opening soon. The Baghdad centre is in preparation.", "ar": "قريباً. مركز بغداد قيد التجهيز." }
     },
     {
       "slug": "bangladesh",
       "code": "bd",
       "url": null,
-      "status": "planned",
+      "status": "coming_soon",
       "name": { "en": "Bangladesh", "ar": "بنغلاديش" },
       "city": { "en": "Dhaka", "ar": "دكا" },
-      "blurb": { "en": "Planned.", "ar": "قيد التخطيط." }
+      "blurb": { "en": "Opening soon. The Dhaka centre is in preparation.", "ar": "قريباً. مركز دكا قيد التجهيز." }
     }
   ],
   "group": {
